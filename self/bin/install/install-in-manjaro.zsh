@@ -104,6 +104,13 @@ packages+=(
 	avahi nss-mdns
 )
 
+# bluetooth {{{2
+
+packages+=(
+	bluez-utils blueman
+	bluez-obex
+)
+
 # archives {{{2
 
 packages+=(
