@@ -29,6 +29,7 @@ aur=clone ; git clone https://aur.archlinux.org/yay.git
 avahi-browse --all --ignore-local --resolve --terminate
 avahi-discover
 avahi-resolve-host-name mandala.local
+battery=consumption ; upower -i "$(upower -e | grep BAT)"
 blkid # sudo
 borg extract ~/backup/borg::taijitu-2023-08-25T20:10:22.264263
 borg list ~/backup/borg

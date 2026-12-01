@@ -140,6 +140,8 @@ packages+=(
 	eza tree ncdu dfc socat
 	htop btop bottom glances
 	procs
+	sysstat
+	upower
 	fdupes jdupes
 	detox
 	calc bc
