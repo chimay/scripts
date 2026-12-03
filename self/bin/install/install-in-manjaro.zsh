@@ -85,7 +85,8 @@ packages+=(
 # shell {{{2
 
 packages+=(
-	zsh fish elvish xonsh nushell
+	zsh bash brush
+	fish elvish xonsh nushell
 	sudo opendoas zensu polkit
 )
 

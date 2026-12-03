@@ -14,6 +14,14 @@ host=$(hostname -s) || host=$(hostname)
 	code=1
 }
 
+# dont-suspend-me.sh {{{1
+
+pgrep -f dont-suspend-me.sh >/dev/null && {
+	echo dont-suspend-me.sh is running
+	echo
+	code=1
+}
+
 # package manager {{{1
 
 pgrep -x pacman >/dev/null && {
@@ -32,6 +40,14 @@ pgrep -ax ssh | grep -v tuios >/dev/null && {
 
 pgrep -ax sshd-session | grep pts >/dev/null && {
 	echo sshd session is running
+	echo
+	code=1
+}
+
+# sync {{{1
+
+pgrep -x unison >/dev/null && {
+	echo unison is running
 	echo
 	code=1
 }
