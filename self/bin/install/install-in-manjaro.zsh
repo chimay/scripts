@@ -50,6 +50,7 @@ packages+=(
 	pacman-contrib
 	pacutils pkgfile expac
 	yay
+	manjaro-downgrade
 )
 
 # file systems {{{2
@@ -225,7 +226,8 @@ packages+=(
 
 packages+=(
 	gnupg gpg-tui age
-	pass pass-otp keepassxc
+	pass pass-otp ripasso
+	keepassxc
 	gnome-keyring
 	qrencode zbar
 )
@@ -415,6 +417,7 @@ packages+=(
 	mpv mplayer
 	vlc vlc-plugins-all vlc-cli vlc-gui-ncurses
 	playerctl
+	audex sound-juicer
 )
 
 # documentation {{{2

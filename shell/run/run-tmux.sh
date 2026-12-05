@@ -2,7 +2,7 @@
 
 tmux="kitty --single-instance tmux"
 
-if ! pgrep -ax tmux
+if ! pgrep -a tmux
 then
 	systemctl --user start tmux
 	[ $? -eq 0 ] || exit 0
