@@ -214,6 +214,7 @@ packages+=(
 	dolphin
 	thunar thunar-volman thunar-vcs-plugin gigolo
 	thunar-archive-plugin thunar-media-tags-plugin
+	pcmanfm pcmanfm-qt
 )
 
 # organize {{{2
