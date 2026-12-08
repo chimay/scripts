@@ -166,6 +166,7 @@ packages+=(
 	python python-pip ipython
 	python-numpy python-matplotlib python-scipy
 	octave
+	gnuplot
 	ocaml opam
 	lua luarocks
 	mujs npm mathjax
