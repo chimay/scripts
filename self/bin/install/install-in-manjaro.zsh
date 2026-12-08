@@ -211,6 +211,7 @@ packages+=(
 packages+=(
 	vifm yazi xplr ranger superfile
 	gvfs openslide atool fuse-zip python-piexif
+	luciole
 	dolphin
 	thunar thunar-volman thunar-vcs-plugin gigolo
 	thunar-archive-plugin thunar-media-tags-plugin
@@ -386,7 +387,8 @@ packages+=(
 	feh sxiv nsxiv imv
 	vimiv viu
 	exiv2 libwebp-utils
-	gwenview scrot
+	gwenview kimageformats qt6-imageformats
+	scrot
 	ueberzugpp
 )
 

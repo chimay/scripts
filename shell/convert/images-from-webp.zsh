@@ -12,6 +12,6 @@ do
 	jpegfile=${image%.*}.jpg
 	echo "dwebp $image -o $pngfile"
 	dwebp $image -o $pngfile
-	echo "convert $pngfile $jpegfile"
-	convert $pngfile $jpegfile
+	echo "magick convert $pngfile $jpegfile"
+	magick convert $pngfile $jpegfile
 done
