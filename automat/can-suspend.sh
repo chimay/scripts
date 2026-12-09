@@ -16,6 +16,18 @@ host=$(hostname -s) || host=$(hostname)
 
 # dont-suspend-me.sh {{{1
 
+[ -f /tmp/dont-suspend-me ] && {
+	echo file /tmp/dont-suspend-me exists
+	echo
+	code=1
+}
+
+[ -f ~/run/dont-suspend-me ] && {
+	echo file ~/run/dont-suspend-me exists
+	echo
+	code=1
+}
+
 pgrep -f dont-suspend-me.sh >/dev/null && {
 	echo dont-suspend-me.sh is running
 	echo

@@ -25,9 +25,9 @@ sync
 [[ $choix = logout ]] && {
 	certain=$(print -l $confirmation | rofi -dmenu -i -p "$choix ? ")
 	[[ $certain = yes ]] && {
-		echo "hypr-logout.zsh"
+		echo "wayland-logout.zsh"
 		echo
-		hypr-logout.zsh
+		wayland-logout.zsh
 	}
 }
 

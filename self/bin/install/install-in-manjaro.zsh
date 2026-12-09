@@ -156,7 +156,9 @@ packages+=(
 
 packages+=(
 	git git-delta lazygit tig
-	gcc make cmake automake autoconf
+	gcc
+	automake autoconf just
+	make cmake ninja meson
 	patch fakeroot pkgconf debugedit
 	byacc bison
 	rust cargo cargo-binstall
@@ -166,7 +168,7 @@ packages+=(
 	python python-pip ipython
 	python-numpy python-matplotlib python-scipy
 	octave
-	gnuplot
+	gnuplot geogebra
 	ocaml opam
 	lua luarocks
 	mujs npm mathjax
@@ -288,6 +290,7 @@ packages+=(
 packages+=(
 	wayland wayland-utils
 	xorg-xwayland xwayland-satellite
+	wlroots0.20
 	qt6-wayland qt5-wayland
 	uwsm
 	nwg-displays
