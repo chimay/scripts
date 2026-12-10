@@ -304,11 +304,12 @@ packages+=(
 	wayvnc
 	fuzzel wmenu wofi
 	grim slurp
-	xdg-desktop-portal xdg-desktop-portal-wlr xdg-desktop-portal-gtk
+	xdg-desktop-portal xdg-desktop-portal-wlr xdg-desktop-portal-gtk xdg-desktop-portal-umbriel
 	waybar
 	quickshell
-	noctalia
 	dms-shell
+	noctalia
+	umbriel
 	wtype
 	wayfire wcm wf-config
 	waypipe waylock
