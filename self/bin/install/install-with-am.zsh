@@ -57,7 +57,7 @@ packages+=(
 packages+=(
 	vieb
 	ladybird
-	#floorp
+	floorp
 	waterfox
 	zen-browser
 	#helium
