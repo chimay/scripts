@@ -213,7 +213,8 @@ packages+=(
 
 packages+=(
 	vifm yazi xplr ranger superfile
-	gvfs openslide atool fuse-zip python-piexif
+	gvfs gvfs-nfs gvfs-smb gvfs-mtp
+	openslide atool fuse-zip python-piexif
 	luciole
 	dolphin
 	thunar thunar-volman thunar-vcs-plugin gigolo
@@ -294,6 +295,7 @@ packages+=(
 	qt6-wayland qt5-wayland
 	uwsm
 	nwg-displays
+	wlr-randr
 	wev
 	wtype ydotool
 	wl-clipboard cliphist nwg-clipman copyq
