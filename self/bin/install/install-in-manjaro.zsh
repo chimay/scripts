@@ -63,6 +63,8 @@ packages+=(
 # libraries {{{2
 
 packages+=(
+	gtk3 gtk-layer-shell
+	python-gobject
 	qt6-base
 )
 
@@ -445,7 +447,7 @@ packages+=(
 	acpi cpupower turbostat thermald
 	android-tools android-file-transfer
 	pcsclite p11-kit pcsc-tools ccid acsccid pinentry opensc # eid stuff
-	gtk3 libassuan openssl libxml2 libproxy
+	libassuan openssl libxml2 libproxy
 )
 
 #print -l $packages

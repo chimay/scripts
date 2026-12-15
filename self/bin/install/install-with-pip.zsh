@@ -20,7 +20,7 @@ echo "pip install --upgrade pip"
 echo
 pip install --upgrade pip
 
-# packages {{{1
+# init {{{1
 
 packages=()
 
@@ -67,6 +67,11 @@ packages+=(
 	edir          # vidir improved
 	trafilatura   # cli tool for readable
 	wptranslate
+)
+
+# wayland {{{1
+
+packages+=(
 )
 
 # image {{{1
