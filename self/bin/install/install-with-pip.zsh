@@ -24,10 +24,18 @@ pip install --upgrade pip
 
 packages=()
 
+# package manager {{{1
+
+packages+=(
+	pipdeptree
+)
+
 # libraries {{{1
 
 packages+=(
 	tldextract    # for qute-pass
+	pandas
+	numpy matplotlib
 )
 
 # package managers {{{1
