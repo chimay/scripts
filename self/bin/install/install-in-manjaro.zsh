@@ -90,7 +90,7 @@ packages+=(
 packages+=(
 	zsh bash brush
 	fish elvish xonsh nushell
-	sudo opendoas zensu polkit
+	sudo opendoas polkit
 )
 
 # remote shell {{{2
@@ -566,9 +566,13 @@ packages_aur+=(
 
 packages_aur+=(
 	task-spooler-cpu
+	#task-spooler-gpu
 )
 
 # apply pikaur {{{1
+
+# ---- using pikaur for it's easy to install with pip
+# ---- see <url:~/racine/self/bin/install/install-with-pip.zsh>
 
 echo "pikaur -S --needed $=packages_aur"
 echo
