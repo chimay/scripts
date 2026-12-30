@@ -368,6 +368,7 @@ packages+=(
 packages+=(
 	texlive-meta # latex and stuff
 	texlive-langfrench
+	qtikz # tikz diagram editor
 	pandoc jq
 	zathura zathura-pdf-mupdf zathura-ps
 	okular evince
