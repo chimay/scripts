@@ -2,4 +2,4 @@
 
 run-neovim-server.sh &
 sleep 2
-run-neovim-qt-client.sh
+run-neovim-qt-client.zsh

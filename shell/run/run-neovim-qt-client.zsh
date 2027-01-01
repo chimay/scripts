@@ -1,12 +1,12 @@
-#! /usr/bin/env sh
+#! /usr/bin/env zsh
 
 xdotool search --class nvim-qt windowactivate && exit 0
 
 rundir=$XDG_RUNTIME_DIR
 
 # ---- log and err files
-logfile=~/log/neovim-server.log
-errfile=~/log/neovim-server.err
+logfile=~/log/neovim-qt-client.log
+errfile=~/log/neovim-qt-client.err
 # ---- save old channels
 exec 3>&1
 exec 4>&2
@@ -17,21 +17,23 @@ exec 4>&2
 exec 1>> $logfile
 exec 2>> $errfile
 
-if [ ! -z $rundir -a -d $rundir ]
+if [ -d $rundir ]
 then
-	socket=$rundir/neovim-socket
+	socketdir=$rundir
 else
-	socket=~/run/socket/neovim
+	socketdir=~/run/socket
 fi
 
-echo neovim qt client socket : $socket
-echo
+candidates=($(print -l $socketdir/nvim*(=) $socketdir/neovim*(=)))
 
-if [ -S $socket ]
+if (( $#candidates > 0 ))
 then
-	nvim-qt --server $socket -- "$@"
+	socket=$(print -l $=candidates | rofi -dmenu -i -p 'neovim socket : ')
+	echo socket : $socket
+	echo
+	exec nvim-qt -- --server $socket --remote-ui "$@"
 else
-	nvim-qt -- "$@"
+	exec nvim-qt -- "$@"
 fi
 
 # ---- restore old channels

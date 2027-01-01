@@ -200,7 +200,7 @@ packages+=(
 packages+=(
 	rlwrap
 	ed gvim
-	neovim neovim-qt python-pynvim
+	neovim neovim-qt neovide python-pynvim
 	tree-sitter-cli
 	pyright python-debugpy
 	helix kakoune
@@ -246,7 +246,7 @@ packages+=(
 	ttf-dejavu ttf-droid ttf-inconsolata
 	adwaita-fonts
 	noto-fonts
-	ttf-jetbrains-mono-nerd
+	ttf-jetbrains-mono ttf-jetbrains-mono-nerd
 )
 
 # display managers {{{2

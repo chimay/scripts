@@ -26,10 +26,9 @@ tmux_sessions=( $(tmux list-sessions -F "#{session_name}") )
 
 # neovim server {{{1
 
-echo Launching neovim server
-echo
-run-neovim-server.sh &
-#sleep 1
+# echo Launching neovim server
+# echo
+# run-neovim-server.sh &
 
 # workspace term {{{1
 
@@ -62,10 +61,15 @@ echo
 um workspace-switch edit
 sleep 1
 
-echo Launching neovim client
+# echo Launching neovim client
+# echo
+# run-neovim-qt-client.sh &
+# sleep 3
+
+echo Launching neovim with neovide
 echo
-run-neovim-qt-client.sh &
-sleep 3
+neovide &
+sleep 2
 
 echo Launching zellij
 echo
