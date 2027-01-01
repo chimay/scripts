@@ -2,6 +2,8 @@
 
 xdotool search --class nvim-qt windowactivate && exit 0
 
+export PATH=~/.local/share/mise/installs/neovim/nightly/bin:$PATH
+
 rundir=$XDG_RUNTIME_DIR
 
 # ---- log and err files
